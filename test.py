@@ -27,6 +27,6 @@ class Persona:
         self.edad = edad  
         self.mostrar_nombre() 
 
-help(Persona)
-
-print(numeros_duplicados)
+#help(Persona)
+print(Persona.__doc__)
+#print(numeros_duplicados)
